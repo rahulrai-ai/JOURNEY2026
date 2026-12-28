@@ -300,4 +300,16 @@ body.is-edit-mode .pill-cap::after {
   .editor-grid-2 {
     grid-template-columns: 1fr;
   }
+
+  .editor-field input,
+  .editor-field select,
+  .editor-field textarea {
+    font-size: 16px;
+    padding: 9px 10px;
+  }
+
+  .editor-btn {
+    min-height: 38px;
+    padding: 8px 14px;
+  }
 }

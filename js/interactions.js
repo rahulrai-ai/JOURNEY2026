@@ -291,6 +291,9 @@ window.JourneyInteractions = (function () {
     });
 
     redrawBoard();
+    if (window.innerWidth <= 1060 && els.centerHub) {
+      els.centerHub.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
   }
 
   function highlightSubItem(subItem, subColor) {
@@ -311,6 +314,9 @@ window.JourneyInteractions = (function () {
       renderHubLinks([{ label: `Open ${subItem.title}`, url: subItem.url }]);
     } else {
       renderHubLinks(state.activeProject && state.activeProject.links ? state.activeProject.links : []);
+    }
+    if (window.innerWidth <= 1060 && els.centerHub) {
+      els.centerHub.scrollIntoView({ behavior: "smooth", block: "start" });
     }
   }
 
